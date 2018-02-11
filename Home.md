@@ -5,7 +5,7 @@ Welcome to the MultiNode wiki!
 - advantages
 
 **Sockets, values & Drive types**
-- push / pull ,when to use, how to configure
+- push / pull ,when to use, how to configure, connecting push to pull and vice versa
 - Value, current status and eventual status
 - node.process, processinternal
 
