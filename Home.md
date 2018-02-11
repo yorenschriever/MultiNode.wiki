@@ -50,76 +50,77 @@ Extra qc patches:
 https://github.com/rybotron/EMIT-Quartz-Composer-Library/tree/master/Quartz%20Composer%20Patches
 
 **Math:**
--Add, Subtract, Divide, Multiply, Modulo
--Floor, Min, Max, Rescale, Constrain
--<, >, =, !=, >=, <=
--Sin, cos, tan, atan2, 
--Expression editor
+- Add, Subtract, Divide, Multiply, Modulo
+- Floor, Min, Max, Rescale, Constrain
+- <, >, =, !=, >=, <=
+- Sin, cos, tan, atan2, 
+- Expression editor
 
 **Logic:**
--And, Or, Xor, Not
--Sample and hold
--FlipFlop (Set/Unset)
--Toggle
--Watcher
+- And, Or, Xor, Not
+- Sample and hold
+- FlipFlop (Set/Unset)
+- Toggle
+- Watcher
 -Counter
 
 **Data**
--Multiplexer / Demultiplexer
+- Multiplexer 
+- Demultiplexer
 
 **Time, sequence generation**
--Smooth, Integrator, Differentiator
--Patch time
--BPM
--LFO
--Random
--Stopwatch
--Sequencer/Event trigger, will bang outputs on specified times after triggered
+- Smooth, Integrator, Differentiator
+- Patch time
+- BPM
+- LFO
+- Random
+- Stopwatch
+- Sequencer/Event trigger, will bang outputs on specified times after triggered
 
 **Color**
--RGBA to Color
--HSLA to Color
--Color to RGBA
--Color to HSLA
--Color smooth
+- RGBA to Color
+- HSLA to Color
+- Color to RGBA
+- Color to HSLA
+- Color smooth
 
 **2D Shapes**
--Line
--Rect
--Circle
--Triangle
--Hexagon
+- Line
+- Rect
+- Circle
+- Triangle
+- Hexagon
 
 **3D Shapes**
--Line
--Cuboid
--Sphere
--Pyramid
--Cone
+- Line
+- Cuboid
+- Sphere
+- Pyramid
+- Cone
 
 **Special graphics layers**
--Camera, will project 3d shapes into a 2d plane
--Blur
--Anti Alias
--Image from file
--Color from expression
+- Camera, will project 3d shapes into a 2d plane
+- Blur
+- Anti Alias
+- Image from file
+- Color from expression
 
--Blend: Add, Lighter, Darker
--Mask
+- Blend: Add, Lighter, Darker
+- Mask
 
 
 **Communication**
--Proxy
--Websocketproxy
--Http rest client
+- Proxy
+- Websocketproxy
+- Http rest client
 
 **I/O**
--Midi in 
--OSC in
--PinInput 
--PinOutput
--AnalogPinOutput
--Play audio/video file (single or random from directory)
+- Midi in 
+- OSC in
+- PinInput 
+- PinOutput
+- AnalogPinOutput
+- Play audio/video file (single or random from directory)
 
 **Control**
 - Iterator 
