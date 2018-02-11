@@ -55,6 +55,7 @@ https://github.com/rybotron/EMIT-Quartz-Composer-Library/tree/master/Quartz%20Co
 - <, >, =, !=, >=, <=
 - Sin, cos, tan, atan2, 
 - Expression editor
+- min, max, avg
 
 **Logic:**
 - And, Or, Xor, Not
@@ -119,6 +120,9 @@ https://github.com/rybotron/EMIT-Quartz-Composer-Library/tree/master/Quartz%20Co
 - PinOutput
 - AnalogPinOutput
 - Play audio/video file (single or random from directory)
+- Serial in
+- Keyboard in
+- Mouse in
 
 **Control**
 - Iterator 
