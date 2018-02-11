@@ -104,10 +104,8 @@ https://github.com/rybotron/EMIT-Quartz-Composer-Library/tree/master/Quartz%20Co
 - Anti Alias
 - Image from file
 - Color from expression
-
 - Blend: Add, Lighter, Darker
 - Mask
-
 
 **Communication**
 - Proxy
